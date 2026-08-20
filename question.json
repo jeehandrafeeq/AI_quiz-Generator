@@ -1,0 +1,104 @@
+[
+    {
+        "topic": "Python",
+        "difficulty": "Easy",
+        "question": "Which keyword is used to define a function?",
+        "options": ["class", "def", "return", "while"],
+        "answer": "def",
+        "explanation": "The def keyword creates a function."
+    },
+    {
+        "topic": "Python",
+        "difficulty": "Easy",
+        "question": "Which function prints output?",
+        "options": ["print()", "echo()", "display()", "write()"],
+        "answer": "print()",
+        "explanation": "print() displays output."
+    },
+    {
+        "topic": "Python",
+        "difficulty": "Medium",
+        "question": "Which data type stores key-value pairs?",
+        "options": ["List", "Tuple", "Dictionary", "Set"],
+        "answer": "Dictionary",
+        "explanation": "Dictionary stores data as key-value pairs."
+    },
+    {
+        "topic": "AI",
+        "difficulty": "Easy",
+        "question": "What does AI stand for?",
+        "options": [
+            "Artificial Intelligence",
+            "Advanced Internet",
+            "Artificial Interface",
+            "Automatic Intelligence"
+        ],
+        "answer": "Artificial Intelligence",
+        "explanation": "AI stands for Artificial Intelligence."
+    },
+    {
+        "topic": "AI",
+        "difficulty": "Easy",
+        "question": "Which company created ChatGPT?",
+        "options": [
+            "Google",
+            "Apple",
+            "OpenAI",
+            "Microsoft"
+        ],
+        "answer": "OpenAI",
+        "explanation": "ChatGPT was created by OpenAI."
+    },
+    {
+        "topic": "AI",
+        "difficulty": "Medium",
+        "question": "Machine Learning is a subset of...",
+        "options": [
+            "Networking",
+            "AI",
+            "Cyber Security",
+            "Database"
+        ],
+        "answer": "AI",
+        "explanation": "Machine Learning is part of AI."
+    },
+    {
+        "topic": "Computer",
+        "difficulty": "Easy",
+        "question": "What does CPU stand for?",
+        "options": [
+            "Central Processing Unit",
+            "Computer Processing Unit",
+            "Control Program Unit",
+            "Central Program Unit"
+        ],
+        "answer": "Central Processing Unit",
+        "explanation": "CPU is the Central Processing Unit."
+    },
+    {
+        "topic": "Computer",
+        "difficulty": "Easy",
+        "question": "Which device is used to move the cursor?",
+        "options": [
+            "Keyboard",
+            "Mouse",
+            "Printer",
+            "Monitor"
+        ],
+        "answer": "Mouse",
+        "explanation": "Mouse is a pointing device."
+    },
+    {
+        "topic": "Computer",
+        "difficulty": "Medium",
+        "question": "Which memory is temporary?",
+        "options": [
+            "ROM",
+            "RAM",
+            "SSD",
+            "DVD"
+        ],
+        "answer": "RAM",
+        "explanation": "RAM loses its data when power is off."
+    }
+]
